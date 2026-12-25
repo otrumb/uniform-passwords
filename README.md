@@ -9,7 +9,8 @@ tag, release, or package publication exists.
 
 ## First use from a source checkout
 
-Install Git, Python 3.12 or newer, and [uv](https://docs.astral.sh/uv/), then run:
+Install Git, Python 3.12 or newer, and [uv](https://docs.astral.sh/uv/), then run
+these commands in PowerShell or a POSIX shell:
 
 ```console
 git clone https://github.com/otrumb/uniform-passwords.git
@@ -52,12 +53,14 @@ Complete output shape, with the generated value replaced by a placeholder:
 
 ## Usage
 
+These commands work in PowerShell and POSIX shells from the source checkout:
+
 ```console
-uniform-passwords
-uniform-passwords --length 32 --count 5 --no-ambiguous
-uniform-passwords --no-symbols --exclude abc --exclude XYZ
-uniform-passwords --json
-python -m uniform_passwords --no-symbols
+uv run uniform-passwords
+uv run uniform-passwords --length 32 --count 5 --no-ambiguous
+uv run uniform-passwords --no-symbols --exclude abc --exclude XYZ
+uv run uniform-passwords --json
+uv run python -m uniform_passwords --no-symbols
 ```
 
 Plain output contains exactly one generated password per line. `--json` emits policy,
