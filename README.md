@@ -9,8 +9,11 @@ tag, release, or package publication exists.
 
 ## First use from a source checkout
 
-Install Git, Python 3.12 or newer, and [uv](https://docs.astral.sh/uv/), then run
-these commands in PowerShell or a POSIX shell:
+Installation requires Python `>=3.12`. CI tests Python 3.12 on Windows and
+Ubuntu. Newer Python versions are allowed but not tested in CI.
+
+Install Git, Python, and [uv](https://docs.astral.sh/uv/), then run these
+commands in PowerShell or a POSIX shell:
 
 ```console
 git clone https://github.com/otrumb/uniform-passwords.git
